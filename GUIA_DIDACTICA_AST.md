@@ -1,0 +1,66 @@
+# Guía didáctica: sc_autoinst_freebsd_C20
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `freebsd-autoinst.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Autoinstalador de aplicaciones pa FreeBSD generado a partir del inventario real de esti equipo (Ubuntu 26.04, 4.606 paquetes dpkg, 544 instalados explícitamente, escritorio XFCE). Traduce los paquetes Debian/Ubuntu a paquetes FreeBSD pkg, detecta l’ disco y verifica cuánto se puede instalar antes de tocar nada.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc_autoinst_freebsd_C20.git
+cd sc_autoinst_freebsd_C20
+chmod +x freebsd-autoinst.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./freebsd-autoinst.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+curl -fLO https://github.com/BENDER35/sc_autoinst_freebsd_C20/releases/latest/download/sc_autoinst_freebsd_C20-1.0.0.zip
+unzip sc_autoinst_freebsd_C20-1.0.0.zip
+cd sc_autoinst_freebsd_C20-1.0.0
+sh freebsd-autoinst.sh --dry-run
+sudo sh freebsd-autoinst.sh --profile minimo
+sudo sh freebsd-autoinst.sh --profile todo -y
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x freebsd-autoinst.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Autoinstalador de aplicaciones para FreeBSD generado a partir del inventario real de este equipo (Ubuntu 26.04, 4.606 paquetes dpkg, 544 instalados explícitamente, escritorio XFCE). Traduce los paquetes Debian/Ubuntu a paquetes FreeBSD pkg, detecta el disco y verifica cuánto se puede instalar antes de tocar nada..

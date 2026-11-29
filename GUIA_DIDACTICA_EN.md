@@ -1,0 +1,66 @@
+# Didactic guide: sc_autoinst_freebsd_C20
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `freebsd-autoinst.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+Autoinstalador de aplicaciones para FreeBSD generado a partir del inventario real de este equipo (Ubuntu 26.04, 4.606 paquetes dpkg, 544 instalados explícitamente, escritorio XFCE). Traduce los paquetes Debian/Ubuntu a paquetes FreeBSD pkg, detecta el disco y verifica cuánto se puede instalar antes de tocar nada.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/sc_autoinst_freebsd_C20.git
+cd sc_autoinst_freebsd_C20
+chmod +x freebsd-autoinst.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./freebsd-autoinst.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+curl -fLO https://github.com/BENDER35/sc_autoinst_freebsd_C20/releases/latest/download/sc_autoinst_freebsd_C20-1.0.0.zip
+unzip sc_autoinst_freebsd_C20-1.0.0.zip
+cd sc_autoinst_freebsd_C20-1.0.0
+sh freebsd-autoinst.sh --dry-run
+sudo sh freebsd-autoinst.sh --profile minimo
+sudo sh freebsd-autoinst.sh --profile todo -y
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x freebsd-autoinst.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Autoinstalador de aplicaciones para FreeBSD generado a partir del inventario real de este equipo (Ubuntu 26.04, 4.606 paquetes dpkg, 544 instalados explícitamente, escritorio XFCE). Traduce los paquetes Debian/Ubuntu a paquetes FreeBSD pkg, detecta el disco y verifica cuánto se puede instalar antes de tocar nada..
