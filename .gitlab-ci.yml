@@ -9,7 +9,8 @@ verify-manifest:
   stage: verify
   image: python:3.12-alpine
   script:
-    - python3 -c "import csv,sys; rows=[r for r in csv.reader(open('data/packages.tsv'), delimiter='\t') if r and not r[0].startswith('#')]; assert all(len(r)==7 for r in rows); print(f'OK: {len(rows)} filas en el manifiesto')"
+    - |
+      python3 -c "import csv,sys; rows=[r for r in csv.reader(open('data/packages.tsv'), delimiter='\t') if r and not r[0].startswith('#')]; assert all(len(r)==7 for r in rows); print(f'OK: {len(rows)} filas en el manifiesto')"
 
 mirror-to-github:
   stage: mirror
