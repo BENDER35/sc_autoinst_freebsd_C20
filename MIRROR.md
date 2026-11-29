@@ -53,3 +53,15 @@ Los commits generados por el mirror incluyen `[skip mirror]`, por lo que el sent
 ## Registro de verificaciones
 
 - _Pendiente de registro tras la publicación inicial (se añadirán aquí los hashes y el resultado real)._
+
+## Verificación realizada (2026-11-29)
+
+| Comprobación | Resultado |
+|---|---|
+| Workflow GitHub → GitLab (`mirror-to-gitlab`, run `46250681931`) | success |
+| Pipeline GitLab → GitHub (`mirror-to-github`) | omitido correctamente por `[skip mirror]` (solo `verify-manifest` se ejecutó) |
+| Árbol de `main` en GitHub | `c22cf700a75851c2a2f9af6299e24bd6d00d95e5` |
+| Árbol de `main` en GitLab | `c22cf700a75851c2a2f9af6299e24bd6d00d95e5` |
+| `mirroring/verify-mirror.sh main` | `ESPEJO OK` |
+
+Los hashes de `HEAD` difieren porque cada lado genera su propio commit de merge, pero el **contenido (tree) es idéntico**.
