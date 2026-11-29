@@ -21,6 +21,9 @@ git clone --quiet --branch "$BRANCH" --single-branch "$SOURCE_URL" "$WORK/repo"
 cd "$WORK/repo"
 git remote add mirror "$TARGET_URL"
 
+# Las etiquetas se sincronizan siempre, incluso si el arbol de la rama ya coincide.
+git push --quiet mirror --tags || log "Aviso: no se pudieron enviar etiquetas"
+
 if git ls-remote --exit-code --heads mirror "$BRANCH" >/dev/null 2>&1; then
     log "Obteniendo rama $BRANCH del destino para detectar cambios concurrentes"
     git fetch --quiet mirror "$BRANCH"

@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Corregido
+- `scripts/mirror.sh`: las etiquetas ahora se empujan incluso cuando el árbol de la rama ya está sincronizado.
+
 ## [1.0.0] - 2026-11-29
 
 ### Añadido
