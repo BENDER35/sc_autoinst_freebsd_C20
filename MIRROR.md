@@ -52,8 +52,6 @@ Los commits generados por el mirror incluyen `[skip mirror]`, por lo que el sent
 
 ## Registro de verificaciones
 
-- _Pendiente de registro tras la publicación inicial (se añadirán aquí los hashes y el resultado real)._
-
 ## Verificación realizada (2026-11-29)
 
 | Comprobación | Resultado |
@@ -75,3 +73,11 @@ Los hashes de `HEAD` difieren porque cada lado genera su propio commit de merge,
 | Commit recibido en GitHub | `baf6f94f1c0317e0c2562e3824b1f36f9be3321a` |
 | Workflow GitHub para ese commit | `skipped` gracias a `[skip mirror]` (sin bucle) |
 | `verify-mirror.sh main` tras la vuelta | `ESPEJO OK` (tree `77d071f6e76193ea80e0f07e37a1cccdd485f1f7`) |
+
+### Release y etiqueta
+
+| Comprobación | Resultado |
+|---|---|
+| Tag `v1.0.0` en GitHub | `be68d58` — release publicada con `sc_autoinst_freebsd_C20-1.0.0.zip` |
+| Tag `v1.0.0` en GitLab | sincronizado y con release propia con el mismo ZIP como asset |
+| Verificación final `verify-mirror.sh main` | `ESPEJO OK` (tree `6308123c68e33b27b96c646e8872bab2c554483b`) |
