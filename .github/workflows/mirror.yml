@@ -1,0 +1,24 @@
+name: mirror-to-gitlab
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    if: ${{ !contains(github.event.head_commit.message, '[skip mirror]') || github.event_name == 'workflow_dispatch' }}
+    steps:
+      - name: Sincronizar GitHub -> GitLab
+        env:
+          SOURCE_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          TARGET_URL: https://oauth2:${{ secrets.GL_TOKEN }}@gitlab.com/BENDER_5000/sc_autoinst_freebsd_C20.git
+          BRANCH: main
+          MIRROR_MESSAGE: 'chore(mirror): sincronizacion desde GitHub [skip mirror]'
+          MIRROR_EMAIL: mirror-bot@users.noreply.github.com
+        run: bash scripts/mirror.sh

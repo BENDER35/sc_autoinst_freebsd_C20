@@ -1,0 +1,55 @@
+# Mirror bidireccional GitHub ↔ GitLab
+
+GitHub (principal): `BENDER35/sc_autoinst_freebsd_C20`
+GitLab (espejo): `BENDER_5000/sc_autoinst_freebsd_C20`
+
+Ambos sentidos usan el mismo script, `scripts/mirror.sh`, y el marcador `[skip mirror]` para evitar bucles:
+
+| Sentido | Disparador | Credencial | Remote destino |
+|---|---|---|---|
+| GitHub → GitLab | `push` a `main`, tags `v*`, `workflow_dispatch` |Secreto GitHub `GL_TOKEN` | `https://oauth2:${GL_TOKEN}@gitlab.com/BENDER_5000/sc_autoinst_freebsd_C20.git` |
+| GitLab → GitHub | `push` a `main`, `web`, `schedule` | Variable GitLab `GH_TOKEN` (masked) | `https://x-access-token:${GH_TOKEN}@github.com/BENDER35/sc_autoinst_freebsd_C20.git` |
+
+`scripts/mirror.sh` compara `HEAD^{tree}` de ambos lados: si el contenido ya coincide, no hace nada. Si difiere, integra cambios concurrentes con `git merge`, crea un commit vacío marcado cuando hace falta y empuja la rama y las etiquetas.
+
+## Configuración de secrets (una sola vez)
+
+Token de GitLab con scope `api` o `write_repository`:
+
+```sh
+glab auth status                       # comprobar sesión como BENDER_5000
+gh secret set GL_TOKEN --repo BENDER35/sc_autoinst_freebsd_C20 < token-gitlab.txt
+```
+
+Token de GitHub con scopes `repo` + `workflow`:
+
+```sh
+gh auth status                         # comprobar sesión como BENDER35
+glab api --method POST \
+  --field key=GH_TOKEN \
+  --field value="$(gh auth token)" \
+  --field protected=true \
+  --field masked=true \
+  projects/BENDER_5000%2Fsc_autoinst_freebsd_C20/variables
+```
+
+## Verificación manual
+
+```sh
+bash mirroring/verify-mirror.sh main
+```
+
+El script clona ambas ramas, compara el árbol (`tree`) y el `HEAD`, e imprime `ESPEJO OK` si el contenido coincide (los hashes de commit pueden diferir porque cada lado genera commits de merge distintos).
+
+## Prueba de ida y vuelta
+
+1. Hacer un commit en GitHub y esperar al workflow `mirror-to-gitlab`.
+2. Comprobar con `verify-mirror.sh`.
+3. Hacer un commit en GitLab y esperar al job `mirror-to-github`.
+4. Volver a comprobar.
+
+Los commits generados por el mirror incluyen `[skip mirror]`, por lo que el sentido inverso no vuelve a empujar.
+
+## Registro de verificaciones
+
+- _Pendiente de registro tras la publicación inicial (se añadirán aquí los hashes y el resultado real)._

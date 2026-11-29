@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/packagesite.yaml
+data/packagesite.pkg
+plan-instalacion.txt
+instalacion.log
+dist/

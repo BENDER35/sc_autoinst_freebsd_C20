@@ -1,0 +1,144 @@
+# debian	motivo
+anydesk	sin equivalente en FreeBSD pkg
+apt-transport-https	obsoleto: apt no existe en FreeBSD
+apt-utils	especifico de APT
+arch-test	utilidad de empaquetado Debian
+aspnetcore-runtime-dbg-10.0	sin equivalente en FreeBSD pkg
+bc	sin equivalente en FreeBSD pkg
+bindgen	sin equivalente en FreeBSD pkg
+binfmt-support	especifico del kernel Linux
+bleachbit	sin equivalente en FreeBSD pkg
+bmap-tools	sin equivalente en FreeBSD pkg
+bsdutils	utilidades de util-linux ya incluidas en base
+btrfs-progs	FreeBSD no soporta Btrfs nativamente; usa ZFS/UFFS
+bully	sin equivalente en FreeBSD pkg
+cgpt	tablas de particiones ChromeOS
+cgroup-tools	cgroups son exclusivos de Linux
+cifs-utils	sin equivalente en FreeBSD pkg
+configuradorfnmt	sin equivalente en FreeBSD pkg
+cubic	constructor de ISO de Ubuntu
+dctrl-tools	lector de campos de control Debian
+debian-archive-keyring	archivo de claves Debian
+debos	herramienta de imagen Debian
+debsums	verificacion de paquetes dpkg
+deemix-gui	no distribuido en FreeBSD pkg
+devscripts	sin equivalente en FreeBSD pkg
+dkms	modulos del kernel Linux
+doomseeker-chocolatedoom	sin equivalente en FreeBSD pkg
+doomseeker-turok2ex	sin equivalente en FreeBSD pkg
+doomseeker-zandronum	sin equivalente en FreeBSD pkg
+droidcam-client	requiere controladores de video Linux
+efibootmgr	sin equivalente en FreeBSD pkg
+equivs	generador de paquetes Debian
+extrepo	gestion de repositorios APT
+flatpak	no soportado en FreeBSD; usa pkg
+grub-common	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64-bin	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64-signed	arranque seguro Linux; usa loader(8)
+grub-pc-bin	FreeBSD usa loader(8), no GRUB
+hostname	sin equivalente en FreeBSD pkg
+init	init de FreeBSD (rc.d), no systemd
+isolinux	arranque BIOS de Linux
+joy2key	entrada de juegos para consola Linux
+kali-archive-keyring	repositorio Kali Linux
+kazam	sin equivalente en FreeBSD pkg
+kmod	gestion de modulos del kernel Linux
+kpartx	device-mapper de Linux; usa geom(8)
+libasound2-data	ALSA no existe en FreeBSD; usa OSS
+libasound2-dev	ALSA no existe en FreeBSD; usa OSS
+libasound2-dev:i386	ALSA no existe en FreeBSD; usa OSS
+libasound2-doc	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugin-bluez	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugin-equal	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugin-smixer	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugin-smixer:i386	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugins	ALSA no existe en FreeBSD; usa OSS
+libasound2-plugins:i386	ALSA no existe en FreeBSD; usa OSS
+libasound2t64	ALSA no existe en FreeBSD; usa OSS
+libasound2t64:i386	ALSA no existe en FreeBSD; usa OSS
+libaudit-dev	sin equivalente en FreeBSD pkg
+libavcodec-dev	usar ffmpeg desde pkg
+libavdevice-dev	usar ffmpeg desde pkg
+libavformat-dev	usar ffmpeg desde pkg
+libavutil-dev	usar ffmpeg desde pkg
+libayatana-appindicator-glib2	indicadores de bandeja Linux
+libc6	glibc no existe en FreeBSD
+libc6:i386	sin equivalente en FreeBSD pkg
+libcairo2	se instala automaticamente como dependencia
+libcaja-extension-dev	sin equivalente en FreeBSD pkg
+libcap-dev	capacidades Linux
+libcups2t64	se instala automaticamente como dependencia
+libdbus-1-3	se instala automaticamente como dependencia
+libdebuginfod-dev	especifico de elfutils Linux
+libdw-dev	especifico de elfutils Linux
+libegl1:i386	sin equivalente en FreeBSD pkg
+libgbm1	mesa de Linux (GBM), no aplica
+libgbm1:i386	sin equivalente en FreeBSD pkg
+libgl1	usar Mesa/DRM de FreeBSD
+libgl1-mesa-dri	controladores DRM de Linux
+libgl1-mesa-dri:i386	sin equivalente en FreeBSD pkg
+libgl1:i386	sin equivalente en FreeBSD pkg
+libglu1-mesa-dev	sin equivalente en FreeBSD pkg
+libgnutls28-dev	sin equivalente en FreeBSD pkg
+libgtk-3-dev	usar gtk3 desde pkg
+libiberty-dev	parte de binutils
+liblzma-dev	liblzma esta en base
+libmagic-dev	usar file/libmagic desde pkg
+libnewt-dev	usar newt desde pkg
+libnuma-dev	NUMA de Linux
+libopenal-dev	usar openal-soft desde pkg
+libpkcs11-fnmtdnie	controlador DNIe propietario
+libpython3-dev	usar python3 desde pkg
+libsdl2-2.0-0:i386	sin equivalente en FreeBSD pkg
+libsdl2-dev:i386	usar sdl2 desde pkg
+libsdl3-dev	usar sdl3 desde pkg
+libspa-0.2-libcamera	PipeWire/Linux
+libstdc++-13-dev	libstdc++ de GCC Linux
+libstdc++-15-dev	libstdc++ de GCC Linux
+libswresample-dev	usar ffmpeg desde pkg
+libtraceevent-dev	trazas del kernel Linux
+libtracefs-dev	trazas del kernel Linux
+libudev-dev	udev es Linux
+libudev1:i386	udev es Linux
+libunwind-dev	usar libunwind desde pkg
+libusb-1.0-0	usar libusb de base/pkg
+libusb-1.0-0-dev	sin equivalente en FreeBSD pkg
+libvlccore9	sin equivalente en FreeBSD pkg
+libwxgtk3.2-dev	usar wxwidgets desde pkg
+libx11-6:i386	sin equivalente en FreeBSD pkg
+libxext6:i386	sin equivalente en FreeBSD pkg
+libxfixes3:i386	sin equivalente en FreeBSD pkg
+libxrandr2:i386	sin equivalente en FreeBSD pkg
+linux-generic	kernel Linux
+linux-headers-7.0.0-15-generic	cabeceras del kernel Linux
+live-build	constructor de imagen Debian
+lsb-release	sin equivalente en FreeBSD pkg
+makedumpfile	volcados de kernel Linux
+mkusb	utilidad de USB de Ubuntu
+mmdebstrap	debootstrap moderno; no aplica
+molotov	no distribuido en FreeBSD pkg
+monodoc-hexbox-manual	documentacion Mono
+monodoc-opentk-manual	documentacion Mono
+monopd	sin equivalente en FreeBSD pkg
+obs-studio	sin equivalente en FreeBSD pkg
+openssh-server	sin equivalente en FreeBSD pkg
+packages-microsoft-prod	repositorio APT de Microsoft
+packettracer	software propietario Cisco
+pacstall	gestionador AUR/Pacstall
+pokemmo-installer	instalador propietario
+pulseaudio-utils:i386	sin equivalente en FreeBSD pkg
+reprepro	repositorio APT
+shim-signed	arranque seguro Linux
+software-properties-common	gestion de repositorios APT
+spdx-licenses	paquete de metadatos Debian
+swapspace	swapspace depende de sysctl Linux
+syslinux-common	cargador de arranque Linux
+ubuntu-minimal	metapaquete Ubuntu
+ubuntu-release-upgrader-core	actualizador Ubuntu
+ubuntu-release-upgrader-gtk	actualizador Ubuntu
+ubuntu-standard	metapaquete Ubuntu
+uidmap	espacios de usuario Linux
+wtmpdb	registro de sesiones systemd
+zerofree	sin equivalente en FreeBSD pkg
+zlib1g-dev	sin equivalente en FreeBSD pkg

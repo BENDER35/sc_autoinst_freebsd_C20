@@ -1,0 +1,17 @@
+Manifiesto generado desde inventario dpkg -> FreeBSD pkg
+Paquetes Debian inventariados: 544
+Paquetes FreeBSD traducidos:   261
+Sin equivalente:               143
+Espacio estimado (sin solapar dependencias): 21805 MiB
+
+Por perfil (filas de manifiesto):
+  base              114
+  desarrollo         93
+  escritorio         31
+  graficos            5
+  idiomas            28
+  juegos              7
+  multimedia         36
+  oficina            13
+  redes              48
+  virtualizacion     29

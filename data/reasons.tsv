@@ -1,0 +1,134 @@
+# Paquetes Debian/Ubuntu que no se traducen a FreeBSD pkg.
+# Formato: paquete_debian<TAB>motivo
+apt-transport-https	obsoleto: apt no existe en FreeBSD
+apt-utils	especifico de APT
+arch-test	utilidad de empaquetado Debian
+binfmt-support	especifico del kernel Linux
+btrfs-progs	FreeBSD no soporta Btrfs nativamente; usa ZFS/UFFS
+bsdutils	utilidades de util-linux ya incluidas en base
+cgpt	tablas de particiones ChromeOS
+cgroup-tools	cgroups son exclusivos de Linux
+cubic	constructor de ISO de Ubuntu
+dctrl-tools	lector de campos de control Debian
+debian-archive-keyring	archivo de claves Debian
+debos	herramienta de imagen Debian
+debsums	verificacion de paquetes dpkg
+deemix-gui	no distribuido en FreeBSD pkg
+device-tree-compiler	(mapeado a dtc; ver aliases.tsv)
+dkms	modulos del kernel Linux
+droidcam-client	requiere controladores de video Linux
+eatmydata	(mapeado a libeatmydata; ver aliases.tsv)
+equivs	generador de paquetes Debian
+extrepo	gestion de repositorios APT
+flatpak	no soportado en FreeBSD; usa pkg
+gcc-multilib	multilib es especifico de Linux/glibc
+gnome-shell	extensiones de GNOME no incluidas
+grml-debootstrap	constructor de sistema Debian
+grub-common	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64-bin	FreeBSD usa loader(8), no GRUB
+grub-efi-amd64-signed	arranque seguro Linux; usa loader(8)
+grub-pc-bin	FreeBSD usa loader(8), no GRUB
+init	init de FreeBSD (rc.d), no systemd
+isolinux	arranque BIOS de Linux
+joy2key	entrada de juegos para consola Linux
+kali-archive-keyring	repositorio Kali Linux
+kmod	gestion de modulos del kernel Linux
+kpartx	device-mapper de Linux; usa geom(8)
+language-pack-*	idiomas de glibc; se usa es-libreoffice/ast-libreoffice
+libasound2*	ALSA no existe en FreeBSD; usa OSS
+libavcodec-dev	usar ffmpeg desde pkg
+libavdevice-dev	usar ffmpeg desde pkg
+libavformat-dev	usar ffmpeg desde pkg
+libavutil-dev	usar ffmpeg desde pkg
+libayatana-appindicator-glib2	indicadores de bandeja Linux
+libc6	glibc no existe en FreeBSD
+libcairo2	se instala automaticamente como dependencia
+libcap-dev	capacidades Linux
+libcups2t64	se instala automaticamente como dependencia
+libdbus-1-3	se instala automaticamente como dependencia
+libdebuginfod-dev	especifico de elfutils Linux
+libdw-dev	especifico de elfutils Linux
+libgbm1	mesa de Linux (GBM), no aplica
+libgl1	usar Mesa/DRM de FreeBSD
+libgl1-mesa-dri	controladores DRM de Linux
+libgtk-3-dev	usar gtk3 desde pkg
+libiberty-dev	parte de binutils
+liblzma-dev	liblzma esta en base
+libmagic-dev	usar file/libmagic desde pkg
+libnewt-dev	usar newt desde pkg
+libnuma-dev	NUMA de Linux
+libopenal-dev	usar openal-soft desde pkg
+libpkcs11-fnmtdnie	controlador DNIe propietario
+libpython3-dev	usar python3 desde pkg
+libsdl2-dev:i386	usar sdl2 desde pkg
+libsdl3-dev	usar sdl3 desde pkg
+libspa-0.2-libcamera	PipeWire/Linux
+libstdc++-13-dev	libstdc++ de GCC Linux
+libstdc++-15-dev	libstdc++ de GCC Linux
+libswresample-dev	usar ffmpeg desde pkg
+libtraceevent-dev	trazas del kernel Linux
+libtracefs-dev	trazas del kernel Linux
+libudev1:i386	udev es Linux
+libudev-dev	udev es Linux
+libunwind-dev	usar libunwind desde pkg
+libusb-1.0-0	usar libusb de base/pkg
+libwxgtk3.2-dev	usar wxwidgets desde pkg
+linux-generic	kernel Linux
+linux-headers-*	cabeceras del kernel Linux
+live-build	constructor de imagen Debian
+makedumpfile	volcados de kernel Linux
+mate-submodules-source	fuentes de MATE; usa mate desde pkg
+mednaffe	(mapeado a mednafen; ver aliases.tsv)
+memtest86+	arranque BIOS Linux
+mkusb	utilidad de USB de Ubuntu
+mmdebstrap	debootstrap moderno; no aplica
+molotov	no distribuido en FreeBSD pkg
+monodoc-*	documentacion Mono
+nsis*	creador de instaladores Windows
+packages-microsoft-prod	repositorio APT de Microsoft
+packettracer	software propietario Cisco
+pacstall	gestionador AUR/Pacstall
+pahole	herramienta BTF del kernel Linux
+pokemmo-installer	instalador propietario
+powershell	usar pwsh desde ports o wine
+python3-apt	apt de Python
+qemu-user-binfmt	binfmt_misc de Linux
+quickemu	(mapeado a virt-manager)
+reprepro	repositorio APT
+rust-src	incluido en rust desde pkg
+shim-signed	arranque seguro Linux
+simple-cdd	constructor de Debian
+snapd	snap no soportado en FreeBSD
+software-properties-common	gestion de repositorios APT
+spdx-licenses	paquete de metadatos Debian
+spotiflyer	(mapeado a spotify-qt)
+steam-libs*	bibliotecas Linux de Steam
+swapspace	swapspace depende de sysctl Linux
+syslinux-common	cargador de arranque Linux
+systemd-container	(mapeado a ezjail)
+systemd-resolved	(mapeado a unbound)
+tasksel	seleccion de tareas Debian
+teamviewer	propietario; usa remmina/RDP
+timeshift	(mapeado a restic)
+torbrowser-launcher	(mapeado a tor-browser)
+ttf-mscorefonts-installer	licencia Microsoft; usa liberation-fonts-ttf
+typecatcher	(mapeado a nitrogen)
+ubuntu-keyring	claves APT de Ubuntu
+ubuntu-minimal	metapaquete Ubuntu
+ubuntu-release-upgrader-core	actualizador Ubuntu
+ubuntu-release-upgrader-gtk	actualizador Ubuntu
+ubuntu-standard	metapaquete Ubuntu
+uidmap	espacios de usuario Linux
+vboot-kernel-utils	verified boot de ChromeOS
+waydroid	requiere Linux containers
+weylus	(mapeado a remmina)
+windows95	(mapeado a wine-devel)
+wine-binfmt	binfmt_misc de Linux
+wspanish	(mapeado a es-hunspell)
+wtmpdb	registro de sesiones systemd
+xfce-polkit	(mapeado a xfce)
+xubuntu-desktop	(mapeado a xfce)
+xubuntu-desktop-minimal	(mapeado a xfce)
+z-library	no distribuido; usa calibre
+z-library*	no distribuido
