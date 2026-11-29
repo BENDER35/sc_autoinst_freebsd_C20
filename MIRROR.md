@@ -65,3 +65,13 @@ Los commits generados por el mirror incluyen `[skip mirror]`, por lo que el sent
 | `mirroring/verify-mirror.sh main` | `ESPEJO OK` |
 
 Los hashes de `HEAD` difieren porque cada lado genera su propio commit de merge, pero el **contenido (tree) es idéntico**.
+
+### Prueba de sentido inverso (GitLab → GitHub)
+
+| Comprobación | Resultado |
+|---|---|
+| Commit creado en GitLab | `229aa0bdaeff84f03836d10c10ee2f4da36914ad` |
+| Pipeline GitLab (`3128546888`) | success — job `mirror-to-github` completado |
+| Commit recibido en GitHub | `baf6f94f1c0317e0c2562e3824b1f36f9be3321a` |
+| Workflow GitHub para ese commit | `skipped` gracias a `[skip mirror]` (sin bucle) |
+| `verify-mirror.sh main` tras la vuelta | `ESPEJO OK` (tree `77d071f6e76193ea80e0f07e37a1cccdd485f1f7`) |
