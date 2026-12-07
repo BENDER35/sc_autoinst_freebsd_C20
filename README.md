@@ -1,4 +1,9 @@
-# sc_autoinst_freebsd_C20
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_autoinst_freebsd_C20
+- GitLab: https://gitlab.com/BENDER_5000/sc_autoinst_freebsd_C20
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Autoinstalador de aplicaciones para **FreeBSD** generado a partir del inventario real de este equipo (Ubuntu 26.04, 4.606 paquetes dpkg, 544 instalados explícitamente, escritorio XFCE). Traduce los paquetes Debian/Ubuntu a paquetes FreeBSD `pkg`, detecta el disco y verifica cuánto se puede instalar antes de tocar nada.
 
